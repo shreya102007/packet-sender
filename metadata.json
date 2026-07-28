@@ -1,0 +1,6 @@
+{
+  "name": "Packet Sender",
+  "description": "Network packet sender application for reading PCAP files and transmitting packets over UDP and TCP interfaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
